@@ -1,0 +1,38 @@
+name: Analyze Exit Survey
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "grad_program_exit_survey_2024.xlsx"
+      - "scripts/analyze_exit_survey.py"
+      - ".github/workflows/analyze-exit-survey.yml"
+  schedule:
+    - cron: "0 6 * * 1"
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run deterministic survey analysis
+        run: python scripts/analyze_exit_survey.py
+
+      - name: Upload analysis artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: macc-core-course-ranking
+          path: |
+            outputs/macc_core_course_rankings.csv
+            outputs/macc_core_course_rankings.md
+            outputs/macc_core_course_rankings.svg

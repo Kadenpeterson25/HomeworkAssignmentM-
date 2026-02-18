@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="478" viewBox="0 0 1100 478">
+<style>text{font-family:Arial,sans-serif;fill:#111827}.title{font-size:24px;font-weight:700}.label{font-size:16px}.value{font-size:14px;fill:#374151}.axis{stroke:#9ca3af;stroke-width:1}.bar{fill:#2563eb}</style>
+<text class="title" x="420" y="32">MAcc Core Courses by Average Benefit Rank (Lower = Better)</text>
+<line class="axis" x1="420" y1="42" x2="420" y2="448"/>
+<text class="label" x="408" y="79" text-anchor="end">ACC 6400 Advanced Tax Business Entities</text>
+<rect class="bar" x="420" y="60.00" width="40.00" height="26" rx="4" ry="4"/>
+<text class="value" x="468.00" y="79">avg 2.4000 (n=55)</text>
+<text class="label" x="408" y="125" text-anchor="end">ACC 6300 Data Analytics</text>
+<rect class="bar" x="420" y="106.00" width="229.00" height="26" rx="4" ry="4"/>
+<text class="value" x="657.00" y="125">avg 3.5455 (n=55)</text>
+<text class="label" x="408" y="171" text-anchor="end">ACC 6560 Financial Theory & Research I</text>
+<rect class="bar" x="420" y="152.00" width="382.00" height="26" rx="4" ry="4"/>
+<text class="value" x="810.00" y="171">avg 4.4727 (n=55)</text>
+<text class="label" x="408" y="217" text-anchor="end">ACC 6060 Professionalism and Leadership</text>
+<rect class="bar" x="420" y="198.00" width="418.00" height="26" rx="4" ry="4"/>
+<text class="value" x="846.00" y="217">avg 4.6909 (n=55)</text>
+<text class="label" x="408" y="263" text-anchor="end">ACC 6510 Financial Audit</text>
+<rect class="bar" x="420" y="244.00" width="439.00" height="26" rx="4" ry="4"/>
+<text class="value" x="867.00" y="263">avg 4.8182 (n=55)</text>
+<text class="label" x="408" y="309" text-anchor="end">ACC 6600 Business Law for Accountants</text>
+<rect class="bar" x="420" y="290.00" width="484.00" height="26" rx="4" ry="4"/>
+<text class="value" x="912.00" y="309">avg 5.0909 (n=55)</text>
+<text class="label" x="408" y="355" text-anchor="end">ACC 6350 Management Control Systems</text>
+<rect class="bar" x="420" y="336.00" width="490.00" height="26" rx="4" ry="4"/>
+<text class="value" x="918.00" y="355">avg 5.1273 (n=55)</text>
+<text class="label" x="408" y="401" text-anchor="end">ACC 6540 Professional Ethics</text>
+<rect class="bar" x="420" y="382.00" width="610.00" height="26" rx="4" ry="4"/>
+<text class="value" x="1038.00" y="401">avg 5.8545 (n=55)</text>
+</svg>
